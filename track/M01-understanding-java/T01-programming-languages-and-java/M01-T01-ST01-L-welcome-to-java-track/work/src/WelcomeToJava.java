@@ -1,6 +1,16 @@
 public class WelcomeToJava {
+
     public static void main(String[] args) {
-        System.out.println("welcome to the java track");
+        int marks = 90;
+        if (marks >= 90) {
+            System.out.println("Grade A");
+        } else if (marks >= 75) {
+            System.out.println("Grade B");
+
+        } else {
+            System.out.println("Grade c");
+        }
 
     }
+
 }
