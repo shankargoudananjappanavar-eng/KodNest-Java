@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "demo8",
+            "request": "launch",
+            "mainClass": "demo8",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
+            "name": "demo7",
+            "request": "launch",
+            "mainClass": "demo7",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
             "name": "demo5",
             "request": "launch",
             "mainClass": "demo5",
