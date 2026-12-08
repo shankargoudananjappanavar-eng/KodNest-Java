@@ -6,6 +6,48 @@
     "configurations": [
         {
             "type": "java",
+            "name": "method2",
+            "request": "launch",
+            "mainClass": "method2",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
+            "name": "pgm4",
+            "request": "launch",
+            "mainClass": "pgm4",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
+            "name": "pgm3",
+            "request": "launch",
+            "mainClass": "pgm3",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
+            "name": "pgm2",
+            "request": "launch",
+            "mainClass": "pgm2",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
+            "name": "pgm1",
+            "request": "launch",
+            "mainClass": "pgm1",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
+            "name": "pgm1",
+            "request": "launch",
+            "mainClass": "methods.pgm1",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
             "name": "demo8",
             "request": "launch",
             "mainClass": "demo8",
