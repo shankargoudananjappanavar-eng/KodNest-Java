@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "StudentApplication",
+            "request": "launch",
+            "mainClass": "StudentApplication",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
             "name": "method2",
             "request": "launch",
             "mainClass": "method2",
