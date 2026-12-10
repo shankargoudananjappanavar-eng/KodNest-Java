@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "CalApp",
+            "request": "launch",
+            "mainClass": "CalApp",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
             "name": "StudentApplication",
             "request": "launch",
             "mainClass": "StudentApplication",
