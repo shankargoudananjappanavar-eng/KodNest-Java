@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Restaurant",
+            "request": "launch",
+            "mainClass": "Restaurant",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
+            "name": "Resturant",
+            "request": "launch",
+            "mainClass": "Resturant",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
+            "name": "Restaurant",
+            "request": "launch",
+            "mainClass": "Practice.Restaurant",
+            "projectName": "KodNest-Java_884e046"
+        },
+        {
+            "type": "java",
             "name": "CalApp",
             "request": "launch",
             "mainClass": "CalApp",
